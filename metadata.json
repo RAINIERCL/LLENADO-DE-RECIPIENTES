@@ -1,0 +1,6 @@
+{
+  "name": "Llenado de Recipientes",
+  "description": "Simulador interactivo de matemáticas para secundaria (NEM) que conecta la forma geométrica de distintos recipientes con sus gráficas de altura respecto al tiempo al llenarse con flujo constante.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
